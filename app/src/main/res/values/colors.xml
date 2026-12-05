@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Brand Palette -->
+    <color name="primary">#3B5BDB</color>
+    <color name="primary_dark">#2B44B8</color>
+    <color name="primary_light">#EDF2FF</color>
+    <color name="secondary">#0CA678</color>
+    <color name="secondary_light">#E6FCF5</color>
+
+    <!-- Neutrals -->
+    <color name="background_light">#F5F7FB</color>
+    <color name="surface_card">#FFFFFF</color>
+    <color name="text_primary">#1E293B</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="text_hint">#94A3B8</color>
+    <color name="border_subtle">#E2E8F0</color>
+
+    <!-- Semantic -->
+    <color name="success">#12B886</color>
+    <color name="success_light">#E6FCF5</color>
+    <color name="warning">#F59F00</color>
+    <color name="warning_light">#FFF9DB</color>
+    <color name="error">#FA5252</color>
+    <color name="error_light">#FFF5F5</color>
+</resources>

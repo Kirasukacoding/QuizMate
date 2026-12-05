@@ -1,0 +1,75 @@
+<resources>
+    <string name="app_name">QuizMate</string>
+    <string name="app_tagline">Subject-Based Practice Quiz &amp; Question Bank</string>
+
+    <!-- Subjects -->
+    <string-array name="subjects_array">
+        <item>Mobile Application Development</item>
+        <item>Database Systems</item>
+        <item>Data Structures &amp; Algorithms</item>
+        <item>Computer Networks</item>
+    </string-array>
+
+    <!-- Study Goals (Selection on Register) -->
+    <string-array name="study_goals_array">
+        <item>Exam Preparation</item>
+        <item>Daily Course Review</item>
+        <item>Quiz Self-Assessment</item>
+        <item>Grade Improvement</item>
+    </string-array>
+
+    <!-- Login & Register -->
+    <string name="login_title">Welcome Back</string>
+    <string name="login_subtitle">Sign in with your QuizMate account</string>
+    <string name="login_username_hint">Username</string>
+    <string name="login_password_hint">Password</string>
+    <string name="login_remember_label">Keep me logged in</string>
+    <string name="btn_login">Login</string>
+    <string name="btn_register">Create Account</string>
+    <string name="msg_wrong_credentials">Invalid username or password.</string>
+    <string name="msg_empty_username">Please enter your username.</string>
+    <string name="msg_empty_password">Please enter your password.</string>
+    <string name="title_register">Create Account</string>
+    <string name="subtitle_register">Register a local student account to save your quiz progress</string>
+    <string name="label_study_goal">Study Goal</string>
+    <string name="label_agree_terms">I agree to the Terms &amp; Conditions</string>
+    <string name="msg_agree_terms_required">Please agree to the Terms &amp; Conditions to continue.</string>
+
+    <!-- Home -->
+    <string name="home_greeting">Ready to Practice?</string>
+    <string name="home_subtitle">Choose a subject and test your knowledge</string>
+    <string name="label_select_subject">Select Subject</string>
+    <string name="label_last_score">Last Score</string>
+    <string name="label_question_count">Available Questions</string>
+    <string name="btn_start_quiz">Start Quiz</string>
+    <string name="btn_manage_questions">Manage Questions</string>
+    <string name="btn_logout">Logout</string>
+
+    <!-- Manage Questions -->
+    <string name="title_manage_questions">Manage Questions</string>
+    <string name="btn_add_question">+ Add Question</string>
+    <string name="empty_questions">No questions for this subject yet.\nTap "+ Add Question" to create one.</string>
+
+    <!-- Add / Edit Question -->
+    <string name="title_add_question">Add New Question</string>
+    <string name="title_edit_question">Edit Question</string>
+    <string name="hint_question_text">Enter question text</string>
+    <string name="hint_option_a">Option A</string>
+    <string name="hint_option_b">Option B</string>
+    <string name="hint_option_c">Option C</string>
+    <string name="hint_option_d">Option D</string>
+    <string name="label_correct_answer">Correct Answer</string>
+    <string name="btn_save">Save Question</string>
+    <string name="btn_update">Update Question</string>
+    <string name="btn_delete">Delete Question</string>
+
+    <!-- Quiz -->
+    <string name="btn_next">Next</string>
+    <string name="btn_submit">Submit</string>
+    <string name="msg_select_answer">Please select an answer</string>
+
+    <!-- Result -->
+    <string name="title_quiz_complete">Quiz Completed!</string>
+    <string name="btn_retry">Retry Quiz</string>
+    <string name="btn_back_home">Back to Home</string>
+</resources>
